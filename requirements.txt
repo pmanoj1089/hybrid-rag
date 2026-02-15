@@ -1,0 +1,14 @@
+streamlit
+openai
+chromadb
+sentence-transformers
+PyPDF2
+pdf2image
+pillow
+pytesseract
+neo4j
+python-dotenv
+tavily-python
+langchain
+langchain-openai
+langchain-community
